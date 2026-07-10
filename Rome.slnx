@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Rome.Test/Rome.Test.csproj" />
+  <Project Path="Rome/Rome.csproj" />
+</Solution>
