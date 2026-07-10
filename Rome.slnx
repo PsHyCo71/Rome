@@ -1,4 +1,8 @@
 <Solution>
-  <Project Path="Rome.Test/Rome.Test.csproj" />
-  <Project Path="Rome/Rome.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/Rome/Rome.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Rome.Tests/Rome.Tests.csproj" />
+  </Folder>
 </Solution>

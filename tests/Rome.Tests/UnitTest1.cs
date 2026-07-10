@@ -1,4 +1,4 @@
-﻿namespace Rome.Test;
+﻿namespace Rome.Tests;
 
 public class UnitTest1
 {
